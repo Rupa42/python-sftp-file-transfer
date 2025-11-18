@@ -1,14 +1,12 @@
 # 🚀 SFTP File Transfer Project using Docker + Paramiko
 
-This project demonstrates how to set up a fully functional **SFTP server using Docker** and how to interact with it using **Python + Paramiko**.This repository showcases a complete **SFTP** workflow environment built using:
+The project simulates a real-world ETL scenario where files are securely exchanged between systems. This serves as an excellent hands-on project for data engineering, ETL workflows.This repository showcases a complete **SFTP** workflow environment built using:
 
 - A Docker-based SFTP server
 
 - Python + Paramiko for client-side operations
 
 - A Jupyter Notebook that demonstrates file uploads, downloads, listings, and deletions
-
-The project simulates a real-world ETL scenario where files are securely exchanged between systems. This serves as an excellent hands-on project for data engineering, ETL workflows.
 
 It includes all core SFTP operations:
 
